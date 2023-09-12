@@ -1,5 +1,3 @@
-# Errors
-
 Here are known error messages and likely causes / solutions.
 
 ## Gatsby build killed with SIGKILL
