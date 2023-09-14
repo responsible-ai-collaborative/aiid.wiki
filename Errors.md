@@ -40,3 +40,17 @@ $ cd site/gatsby-site
 $ node src/scripts/translate-incident-reports.js
 ```
 
+## Realm trigger error
+
+If `onIncidentUpdate` and `onNewIncident` triggers fail and can't be restarted, this is because a recent deploy was finished and the triggers has too much Incident updates to process.
+
+<img width="1400" alt="image" src="https://github.com/responsible-ai-collaborative/aiid/assets/6564809/9449e0b8-246b-4fbf-babf-8010b1006d90">
+
+It is good to know that these two triggers are used for managing Incident update notifications, so they are not needed on Staging.
+If you want to test the notification process on Staging or any other testing environment, you can restart each trigger by following these steps:
+
+1. Click `Restart` button
+2. Uncheck `Restart this trigger with a resume token?` option
+3. Click `Resume Trigger` button
+
+
