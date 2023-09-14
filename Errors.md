@@ -40,7 +40,7 @@ $ cd site/gatsby-site
 $ node src/scripts/translate-incident-reports.js
 ```
 
-## Realm trigger error
+## Realm trigger errors
 
 If `onIncidentUpdate` and `onNewIncident` triggers fail and can't be restarted, this is because a recent deploy was finished and the triggers has too much Incident updates to process.
 
