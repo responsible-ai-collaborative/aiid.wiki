@@ -54,6 +54,7 @@ value_ja: 'instant_search-ja_epoch_incident_date_desc',
 ```
 
 - Add Blog posts translations under folder: `site/gatsby-site/blog`. E.g.:
-`site/gatsby-site/blog/incident-report-2023-january/index.ja.mdx`
+`site/gatsby-site/blog/incident-report-2023-january/index.ja.mdx`.
+This won't be mandatory after this [issue](https://github.com/responsible-ai-collaborative/aiid/issues/2545) is resolved.
 
 - Run the tests. If tests fail, take a look at this [PR folder](https://github.com/responsible-ai-collaborative/aiid/tree/6142be5653a91469c0257f7f2556ddfa1532517e/site/gatsby-site/cypress/e2e) for reference.
