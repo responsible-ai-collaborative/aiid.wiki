@@ -1,4 +1,4 @@
-This [PR #2439 "Support JA locale"](https://github.com/responsible-ai-collaborative/aiid/pull/2439/files) works as an example.
+This [PR #2562 "Support JA locale"](https://github.com/responsible-ai-collaborative/aiid/pull/2562/files) works as an example.
 
 **Follow these steps in order to add a new language to the site:**
 
