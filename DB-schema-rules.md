@@ -1,5 +1,7 @@
 ## Summary
 
+As of January 31, 2024 with [PR #2406](https://github.com/responsible-ai-collaborative/aiid/pull/2406).
+
 ### `aiidprod` DB
 
 - `candidates`:
