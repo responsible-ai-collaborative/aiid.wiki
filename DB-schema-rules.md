@@ -45,6 +45,7 @@ As of January 31, 2024 with [PR #2406](https://github.com/responsible-ai-collabo
 
 - `submissions`:
   - Admin has full access
+  - `incident_editor` has full access
   - Everybody can search and create items
 
 - `taxa`:
