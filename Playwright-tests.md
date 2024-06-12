@@ -3,7 +3,7 @@
 
 * use `gatsby serve` instead of `gatsby develop` to avoid building functions and pages before a test is run
 * set the number of workers to 1 if using `gatsby develop` in playwright.config.ts and `SKIP_PAGE_CREATOR` variable to limit what's built 
-* use the vscode official playwright extension to debug and run tests https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright
+* use the [vscode official Playwright extension](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright) to debug and run tests
 * start the test browser window with devtools open: `use: { ...devices['Desktop Chrome'], launchOptions: {args: ['--auto-open-devtools-for-tabs']} },`
 
 ## Migration from Cypress prompt
