@@ -135,6 +135,18 @@ export function conditionalIt(condition: boolean, description: string, fn: any) 
     }
 }
 
+If the conditionalIt looks like this:
+conditionalIt(!Cypress.env('isEmptyEnvironment') && Cypress.env('e2eUsername') && Cypress.env('e2ePassword'),'test name', () => {
+    // test code
+});
+It should be updated to 
+conditionalIt(
+    !config.IS_EMPTY_ENVIRONMENT && !!config.E2E_ADMIN_USERNAME && !!config.E2E_ADMIN_PASSWORD,
+    'test name',
+    async ({ page }) => {
+        // test code
+    });
+
 
 The maybeIt function has been updated and looks like this:
 
@@ -148,4 +160,15 @@ cy.login(Cypress.env('e2eUsername'), Cypress.env('e2ePassword'));
 gets converted to
 
 await login(page, config.E2E_ADMIN_USERNAME, config.E2E_ADMIN_PASSWORD);
+
+The const now = new Date();
+
+    cy.clock(now); gets converted to const now = new Date();
+
+    await page.addInitScript(`{
+      Date.now = () => ${now.getTime()};
+  }`);
+
+Please prevail the use of Playwright locators (https://playwright.dev/docs/locators) over page.locator
+For example instead of page.locator(":has-text('some text')") use page.getByText('some text')
 ```
