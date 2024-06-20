@@ -132,7 +132,7 @@ expect(variables.set).toEqual({
 ```
 
 
-The conditionalIt and maybeIt functions will not be used anymore
+- The conditionalIt and maybeIt functions will not be used anymore. They get converted to `test`
 
 For tests that require login:
 
@@ -149,7 +149,7 @@ test('test name', async ({ page, login }) => {
 });
 ```
 
-The setEditorText function has been updated and looks like this:
+- The setEditorText function has been updated and looks like this:
 
 ```
    export async function setEditorText(page: Page, value: string, selector: string = '.CodeMirror') {
@@ -165,7 +165,7 @@ The setEditorText function has been updated and looks like this:
     );
   }
 ```  
-  The getEditorText function has been updated and looks like this:
+ - The getEditorText function has been updated and looks like this:
 
 ```
   export async function getEditorText(page: Page, selector: string = '.CodeMirror'): Promise<string> {
