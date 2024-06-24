@@ -132,7 +132,7 @@ expect(variables.set).toEqual({
 ```
 
 
-- The conditionalIt and maybeIt functions will not be used anymore. They get converted to `test`
+The conditionalIt and maybeIt functions will not be used anymore
 
 For tests that require login:
 
@@ -149,7 +149,7 @@ test('test name', async ({ page, login }) => {
 });
 ```
 
-- The setEditorText function has been updated and looks like this:
+The setEditorText function has been updated and looks like this:
 
 ```
    export async function setEditorText(page: Page, value: string, selector: string = '.CodeMirror') {
@@ -165,7 +165,7 @@ test('test name', async ({ page, login }) => {
     );
   }
 ```  
- - The getEditorText function has been updated and looks like this:
+  The getEditorText function has been updated and looks like this:
 
 ```
   export async function getEditorText(page: Page, selector: string = '.CodeMirror'): Promise<string> {
@@ -178,4 +178,22 @@ test('test name', async ({ page, login }) => {
     );
   }
 ```
+
+If you encounter 
+```
+conditionalIt(
+  !Cypress.env('isEmptyEnvironment') && Cypress.env('e2eUsername') && Cypress.env('e2ePassword'),
+  'test name',
+  () => {
+    // test code
+  }
+);
+  ```
+It should get converted to:
+```
+test('test name', async ({ page, skipOnEmptyEnvironment }) => {
+  // test code
+}
+```
+
 Now I'm going to give you cypress tests to convert:
