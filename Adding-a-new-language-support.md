@@ -1,5 +1,3 @@
-This [PR #2562 "Support JA locale"](https://github.com/responsible-ai-collaborative/aiid/pull/2562/files) works as an example.
-
 **Follow these steps in order to add a new language to the site:**
 
 - Add the new language code to the available languages `.env` variable `GATSBY_AVAILABLE_LANGUAGES`. E.g.: 
